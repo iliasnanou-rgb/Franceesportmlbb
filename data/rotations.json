@@ -1,0 +1,62 @@
+[
+ {
+  "numero": 1,
+  "debut": "19h00",
+  "fin": "19h32",
+  "repos": [
+   "Naroko",
+   "Bagi",
+   "Isaac",
+   "Honour",
+   "Clopage"
+  ]
+ },
+ {
+  "numero": 2,
+  "debut": "19h36",
+  "fin": "20h08",
+  "repos": [
+   "Amaury",
+   "Youyou",
+   "Retriv",
+   "Starboy",
+   "Wrath"
+  ]
+ },
+ {
+  "numero": 3,
+  "debut": "20h12",
+  "fin": "20h44",
+  "repos": [
+   "Ifreez",
+   "Oblivion",
+   "Slayer",
+   "Milkoss",
+   "Mericless"
+  ]
+ },
+ {
+  "numero": 4,
+  "debut": "20h48",
+  "fin": "21h20",
+  "repos": [
+   "Gwodzi",
+   "Kephren",
+   "Kosa",
+   "Furki",
+   "Boop"
+  ]
+ },
+ {
+  "numero": 5,
+  "debut": "21h24",
+  "fin": "21h56",
+  "repos": [
+   "Nexam",
+   "Shyno",
+   "Chaperon",
+   "Kodes",
+   "Myzuki"
+  ]
+ }
+]

@@ -1,0 +1,34 @@
+{
+ "qualifies": [
+  {
+   "nom": "Zedel",
+   "role": "Jungle"
+  },
+  {
+   "nom": "Sankai",
+   "role": "Roam"
+  },
+  {
+   "nom": "Haru",
+   "role": "EXP"
+  },
+  {
+   "nom": "Xenox",
+   "role": "Gold"
+  },
+  {
+   "nom": "Bictor",
+   "role": "À confirmer"
+  },
+  {
+   "nom": "Nirvana",
+   "role": "À confirmer"
+  }
+ ],
+ "staff": [
+  {
+   "nom": "Coach NKS",
+   "fonction": "Sélectionneur"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+[
+ {
+  "quand": "16 décembre 2026",
+  "titre": "Tryouts nationaux",
+  "detail": "25 joueurs, 5 rotations, 10 scrims. C'est un premier tri.",
+  "etat": "prochain"
+ },
+ {
+  "quand": "Décembre à février",
+  "titre": "Sélection nationale",
+  "detail": "Le staff suit chaque joueur et resserre la liste.",
+  "etat": "a_venir"
+ },
+ {
+  "quand": "15 janvier 2027",
+  "titre": "Dépôt du roster élargi",
+  "detail": "Date limite ENC. Jusqu'à 10 joueurs.",
+  "etat": "a_venir"
+ },
+ {
+  "quand": "Février 2027",
+  "titre": "Révélation des rosters",
+  "detail": "Annonce officielle ENC.",
+  "etat": "a_venir"
+ },
+ {
+  "quand": "Février à octobre 2027",
+  "titre": "Matchs de classement ENC",
+  "detail": "Rencontres contre les autres nations.",
+  "etat": "a_venir"
+ },
+ {
+  "quand": "31 mai 2027",
+  "titre": "Rosters ENC verrouillés",
+  "detail": "5 titulaires et 1 remplaçant.",
+  "etat": "a_venir"
+ },
+ {
+  "quand": "Août 2027",
+  "titre": "Nations confirmées",
+  "detail": "Toutes les nations participantes sont connues.",
+  "etat": "a_venir"
+ },
+ {
+  "quand": "Novembre 2027",
+  "titre": "ENC",
+  "detail": "Esports Nations Cup, phase finale.",
+  "etat": "a_venir"
+ }
+]

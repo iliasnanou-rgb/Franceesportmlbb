@@ -1,0 +1,602 @@
+[
+ {
+  "id": "r1s1",
+  "rotation": 1,
+  "scrim": 1,
+  "debut": "19h00",
+  "fin": "19h32",
+  "equipes": [
+   {
+    "nom": "Équipe 2",
+    "joueurs": [
+     {
+      "nom": "Ifreez",
+      "role": "Roam"
+     },
+     {
+      "nom": "Shyno",
+      "role": "EXP"
+     },
+     {
+      "nom": "Kosa",
+      "role": "Gold"
+     },
+     {
+      "nom": "Starboy",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Mericless",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 3",
+    "joueurs": [
+     {
+      "nom": "Amaury",
+      "role": "Roam"
+     },
+     {
+      "nom": "Oblivion",
+      "role": "EXP"
+     },
+     {
+      "nom": "Chaperon",
+      "role": "Gold"
+     },
+     {
+      "nom": "Furki",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Wrath",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r1s2",
+  "rotation": 1,
+  "scrim": 2,
+  "debut": "19h00",
+  "fin": "19h32",
+  "equipes": [
+   {
+    "nom": "Équipe 4",
+    "joueurs": [
+     {
+      "nom": "Nexam",
+      "role": "Roam"
+     },
+     {
+      "nom": "Kephren",
+      "role": "EXP"
+     },
+     {
+      "nom": "Retriv",
+      "role": "Gold"
+     },
+     {
+      "nom": "Milkoss",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Myzuki",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 5",
+    "joueurs": [
+     {
+      "nom": "Gwodzi",
+      "role": "Roam"
+     },
+     {
+      "nom": "Youyou",
+      "role": "EXP"
+     },
+     {
+      "nom": "Slayer",
+      "role": "Gold"
+     },
+     {
+      "nom": "Kodes",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Boop",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r2s1",
+  "rotation": 2,
+  "scrim": 1,
+  "debut": "19h36",
+  "fin": "20h08",
+  "equipes": [
+   {
+    "nom": "Équipe 2",
+    "joueurs": [
+     {
+      "nom": "Nexam",
+      "role": "Roam"
+     },
+     {
+      "nom": "Bagi",
+      "role": "EXP"
+     },
+     {
+      "nom": "Slayer",
+      "role": "Gold"
+     },
+     {
+      "nom": "Furki",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Myzuki",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 3",
+    "joueurs": [
+     {
+      "nom": "Gwodzi",
+      "role": "Roam"
+     },
+     {
+      "nom": "Shyno",
+      "role": "EXP"
+     },
+     {
+      "nom": "Isaac",
+      "role": "Gold"
+     },
+     {
+      "nom": "Milkoss",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Boop",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r2s2",
+  "rotation": 2,
+  "scrim": 2,
+  "debut": "19h36",
+  "fin": "20h08",
+  "equipes": [
+   {
+    "nom": "Équipe 4",
+    "joueurs": [
+     {
+      "nom": "Naroko",
+      "role": "Roam"
+     },
+     {
+      "nom": "Oblivion",
+      "role": "EXP"
+     },
+     {
+      "nom": "Kosa",
+      "role": "Gold"
+     },
+     {
+      "nom": "Kodes",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Clopage",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 5",
+    "joueurs": [
+     {
+      "nom": "Ifreez",
+      "role": "Roam"
+     },
+     {
+      "nom": "Kephren",
+      "role": "EXP"
+     },
+     {
+      "nom": "Chaperon",
+      "role": "Gold"
+     },
+     {
+      "nom": "Honour",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Mericless",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r3s1",
+  "rotation": 3,
+  "scrim": 1,
+  "debut": "20h12",
+  "fin": "20h44",
+  "equipes": [
+   {
+    "nom": "Équipe 2",
+    "joueurs": [
+     {
+      "nom": "Amaury",
+      "role": "Roam"
+     },
+     {
+      "nom": "Kephren",
+      "role": "EXP"
+     },
+     {
+      "nom": "Isaac",
+      "role": "Gold"
+     },
+     {
+      "nom": "Kodes",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Wrath",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 3",
+    "joueurs": [
+     {
+      "nom": "Nexam",
+      "role": "Roam"
+     },
+     {
+      "nom": "Youyou",
+      "role": "EXP"
+     },
+     {
+      "nom": "Kosa",
+      "role": "Gold"
+     },
+     {
+      "nom": "Honour",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Myzuki",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r3s2",
+  "rotation": 3,
+  "scrim": 2,
+  "debut": "20h12",
+  "fin": "20h44",
+  "equipes": [
+   {
+    "nom": "Équipe 4",
+    "joueurs": [
+     {
+      "nom": "Gwodzi",
+      "role": "Roam"
+     },
+     {
+      "nom": "Bagi",
+      "role": "EXP"
+     },
+     {
+      "nom": "Chaperon",
+      "role": "Gold"
+     },
+     {
+      "nom": "Starboy",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Boop",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 5",
+    "joueurs": [
+     {
+      "nom": "Naroko",
+      "role": "Roam"
+     },
+     {
+      "nom": "Shyno",
+      "role": "EXP"
+     },
+     {
+      "nom": "Retriv",
+      "role": "Gold"
+     },
+     {
+      "nom": "Furki",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Clopage",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r4s1",
+  "rotation": 4,
+  "scrim": 1,
+  "debut": "20h48",
+  "fin": "21h20",
+  "equipes": [
+   {
+    "nom": "Équipe 2",
+    "joueurs": [
+     {
+      "nom": "Naroko",
+      "role": "Roam"
+     },
+     {
+      "nom": "Youyou",
+      "role": "EXP"
+     },
+     {
+      "nom": "Chaperon",
+      "role": "Gold"
+     },
+     {
+      "nom": "Milkoss",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Clopage",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 3",
+    "joueurs": [
+     {
+      "nom": "Ifreez",
+      "role": "Roam"
+     },
+     {
+      "nom": "Bagi",
+      "role": "EXP"
+     },
+     {
+      "nom": "Retriv",
+      "role": "Gold"
+     },
+     {
+      "nom": "Kodes",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Mericless",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r4s2",
+  "rotation": 4,
+  "scrim": 2,
+  "debut": "20h48",
+  "fin": "21h20",
+  "equipes": [
+   {
+    "nom": "Équipe 4",
+    "joueurs": [
+     {
+      "nom": "Amaury",
+      "role": "Roam"
+     },
+     {
+      "nom": "Shyno",
+      "role": "EXP"
+     },
+     {
+      "nom": "Slayer",
+      "role": "Gold"
+     },
+     {
+      "nom": "Honour",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Wrath",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 5",
+    "joueurs": [
+     {
+      "nom": "Nexam",
+      "role": "Roam"
+     },
+     {
+      "nom": "Oblivion",
+      "role": "EXP"
+     },
+     {
+      "nom": "Isaac",
+      "role": "Gold"
+     },
+     {
+      "nom": "Starboy",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Myzuki",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r5s1",
+  "rotation": 5,
+  "scrim": 1,
+  "debut": "21h24",
+  "fin": "21h56",
+  "equipes": [
+   {
+    "nom": "Équipe 2",
+    "joueurs": [
+     {
+      "nom": "Gwodzi",
+      "role": "Roam"
+     },
+     {
+      "nom": "Oblivion",
+      "role": "EXP"
+     },
+     {
+      "nom": "Retriv",
+      "role": "Gold"
+     },
+     {
+      "nom": "Honour",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Boop",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 3",
+    "joueurs": [
+     {
+      "nom": "Naroko",
+      "role": "Roam"
+     },
+     {
+      "nom": "Kephren",
+      "role": "EXP"
+     },
+     {
+      "nom": "Slayer",
+      "role": "Gold"
+     },
+     {
+      "nom": "Starboy",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Clopage",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ },
+ {
+  "id": "r5s2",
+  "rotation": 5,
+  "scrim": 2,
+  "debut": "21h24",
+  "fin": "21h56",
+  "equipes": [
+   {
+    "nom": "Équipe 4",
+    "joueurs": [
+     {
+      "nom": "Ifreez",
+      "role": "Roam"
+     },
+     {
+      "nom": "Youyou",
+      "role": "EXP"
+     },
+     {
+      "nom": "Isaac",
+      "role": "Gold"
+     },
+     {
+      "nom": "Furki",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Mericless",
+      "role": "Mid"
+     }
+    ]
+   },
+   {
+    "nom": "Équipe 5",
+    "joueurs": [
+     {
+      "nom": "Amaury",
+      "role": "Roam"
+     },
+     {
+      "nom": "Bagi",
+      "role": "EXP"
+     },
+     {
+      "nom": "Kosa",
+      "role": "Gold"
+     },
+     {
+      "nom": "Milkoss",
+      "role": "Jungle"
+     },
+     {
+      "nom": "Wrath",
+      "role": "Mid"
+     }
+    ]
+   }
+  ],
+  "resultat": null
+ }
+]

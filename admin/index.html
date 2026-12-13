@@ -1,0 +1,40 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Espace staff</title><link rel="icon" href="/assets/favicon-enc.png">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Barlow:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/css/site.css"><link rel="stylesheet" href="/css/enc.css"></head>
+<body class="t-enc" data-sec="enc" data-page="admin"><div id="top"></div>
+<main><section style="padding-bottom:20px"><div class="wrap"><h1>Espace staff</h1>
+<p style="margin-top:14px">Saisissez les résultats ici. Le brouillon reste dans ce navigateur. Quand vous avez fini, téléchargez le fichier, remplacez-le dans le dossier <code>data</code> du dépôt GitHub et faites un commit : Netlify republie le site en une minute.</p></div></section>
+<section style="padding-top:0"><div class="wrap">
+<div class="chips" id="tabs"><button class="chip" data-t="m" aria-pressed="true">Résultats des matchs</button><button class="chip" data-t="j" aria-pressed="false">Statut des joueurs</button><button class="chip" data-t="s" aria-pressed="false">Annonces de scrims</button></div>
+<div id="m"><div class="panel"><label>Match<select id="sel"></select></label>
+<div class="fgrid" style="margin:14px 0"><label>Score équipe A<input id="sa" type="number" min="0"></label><label>Score équipe B<input id="sb" type="number" min="0"></label><label>Durée (mm:ss)<input id="du" placeholder="14:32"></label></div>
+<div id="grid"></div>
+<label style="margin-top:14px">Captures d'écran (un chemin par ligne, ex : /assets/matchs/r1s1-1.jpg)<textarea id="caps" rows="3"></textarea></label>
+<div class="row" style="margin-top:16px"><button class="btn" id="save">Enregistrer le brouillon</button><button class="btn ghost" id="exp">Télécharger matchs.json</button><button class="btn ghost" id="clr">Effacer ce résultat</button></div><p id="msg" class="muted" role="status"></p></div></div>
+<div id="j" hidden><div class="panel"><div class="tw" id="jt"></div><div class="row" style="margin-top:16px"><button class="btn" id="jx">Télécharger joueurs.json</button></div></div></div>
+<div id="s" hidden><div class="panel"><p class="muted">Les annonces reçues arrivent dans Netlify, rubrique Forms. Recopiez ici celles à publier.</p><div class="fgrid" style="margin:14px 0"><label>Équipe<input id="s1"></label><label>Discord<input id="s2"></label><label>Jour<input type="date" id="s3"></label><label>Heure<input type="time" id="s4"></label><label>Format<input id="s5" value="BO1"></label><label>Niveau<input id="s6"></label></div><label>Message<input id="s7"></label>
+<div class="row" style="margin-top:14px"><button class="btn" id="sa2">Ajouter l'annonce</button><button class="btn ghost" id="sx">Télécharger scrims.json</button></div><ul id="sl" style="margin-top:16px"></ul></div></div>
+</div></section></main>
+<script>
+const q=s=>document.querySelector(s),dl=(n,o)=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify(o,null,1)],{type:'application/json'}));a.download=n;a.click()};
+const ld=async n=>{const k='draft-'+n;try{const l=localStorage.getItem(k);if(l)return JSON.parse(l)}catch(e){}return (await fetch('/data/'+n+'.json',{cache:'no-cache'})).json()};
+const sv=(n,o)=>{try{localStorage.setItem('draft-'+n,JSON.stringify(o))}catch(e){}};
+(async()=>{let M=await ld('matchs'),J=await ld('joueurs'),S=await ld('scrims');
+q('#tabs').onclick=e=>{const b=e.target.closest('[data-t]');if(!b)return;document.querySelectorAll('#tabs .chip').forEach(x=>x.setAttribute('aria-pressed',x===b));['m','j','s'].forEach(k=>q('#'+k).hidden=k!==b.dataset.t)};
+q('#sel').innerHTML=M.map((m,i)=>`<option value="${i}">Rotation ${m.rotation}, scrim ${m.scrim} (${m.debut})</option>`).join('');
+const cur=()=>M[+q('#sel').value];
+const draw=()=>{const m=cur(),r=m.resultat||{};q('#sa').value=r.scores?.[0]??'';q('#sb').value=r.scores?.[1]??'';q('#du').value=r.duree||'';q('#caps').value=(r.captures||[]).join('\n');
+ q('#grid').innerHTML=m.equipes.map((t,i)=>`<h3 style="margin:16px 0 8px">Équipe ${i?'B':'A'} : ${t.nom}</h3>`+t.joueurs.map(p=>{const x=(r.stats||{})[p.nom]||{};return `<div class="fgrid" style="margin-bottom:8px;align-items:end"><b>${p.nom} <span class="muted">${p.role}</span></b>${['k','d','a','dmg'].map(c=>`<label>${{k:'Kills',d:'Morts',a:'Assists',dmg:'Dégâts'}[c]}<input data-p="${p.nom}" data-c="${c}" type="number" min="0" value="${x[c]??''}"></label>`).join('')}</div>`}).join('')).join('')};
+q('#sel').onchange=draw;draw();
+q('#save').onclick=()=>{const m=cur(),st={};document.querySelectorAll('[data-p]').forEach(i=>{(st[i.dataset.p]??={})[i.dataset.c]=i.value===''?'':+i.value});
+ m.resultat={scores:[+q('#sa').value,+q('#sb').value],duree:q('#du').value,stats:st,captures:q('#caps').value.split('\n').map(x=>x.trim()).filter(Boolean)};sv('matchs',M);q('#msg').textContent='Brouillon enregistré. Pensez à télécharger matchs.json.'};
+q('#clr').onclick=()=>{cur().resultat=null;sv('matchs',M);draw();q('#msg').textContent='Résultat effacé.'};
+q('#exp').onclick=()=>dl('matchs.json',M);
+const lab={en_lice:'En lice',retenu:'Retenu',liste:"Liste d'attente",elimine:'Éliminé'};
+q('#jt').innerHTML=`<table><thead><tr><th>Joueur</th><th>Rôle</th><th>Statut</th></tr></thead><tbody>${J.map((p,i)=>`<tr><td><b>${p.nom}</b></td><td>${p.role}</td><td><select data-j="${i}">${Object.entries(lab).map(([k,v])=>`<option value="${k}"${(p.statut||'en_lice')===k?' selected':''}>${v}</option>`).join('')}</select></td></tr>`).join('')}</tbody></table>`;
+q('#jt').onchange=e=>{J[+e.target.dataset.j].statut=e.target.value;sv('joueurs',J)};q('#jx').onclick=()=>dl('joueurs.json',J);
+const sl=()=>{q('#sl').innerHTML=S.map((s,i)=>`<li>${s.equipe}, ${s.date} ${s.heure}, ${s.discord} <button class="chip" data-d="${i}">Retirer</button></li>`).join('')};sl();
+q('#sa2').onclick=()=>{S.push({equipe:q('#s1').value,discord:q('#s2').value,date:q('#s3').value,heure:q('#s4').value,format:q('#s5').value,niveau:q('#s6').value,message:q('#s7').value});sv('scrims',S);sl()};
+q('#sl').onclick=e=>{const i=e.target.dataset.d;if(i===undefined)return;S.splice(+i,1);sv('scrims',S);sl()};q('#sx').onclick=()=>dl('scrims.json',S);
+})();
+</script><script src="/js/app.js"></script></body></html>
